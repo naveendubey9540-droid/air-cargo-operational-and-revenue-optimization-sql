@@ -10,7 +10,7 @@ This project analyzes flight, route, and customer ticketing data to:
 -----
 
 ## Technical Stack
-- **Database**: MySQL / PostgreSQL
+- **Database**: MySQL
 - **Core Concepts**: Multi-table Joins, Subqueries, Window Functions, OLAP (ROLLUP), Indexing, Execution Plans (EXPLAIN), Role-Based Access Control (RBAC), Stored Procedures, Views
 -----
 ## Key Contributions
